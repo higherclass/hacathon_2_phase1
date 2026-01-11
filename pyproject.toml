@@ -1,0 +1,11 @@
+[project]
+name = "evolution-of-todo"
+version = "1.0.0"
+description = "A clean, spec-driven, in-memory Todo CLI application."
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[tool.uv]
+# This section can be used for uv-specific configurations if needed in the future.
